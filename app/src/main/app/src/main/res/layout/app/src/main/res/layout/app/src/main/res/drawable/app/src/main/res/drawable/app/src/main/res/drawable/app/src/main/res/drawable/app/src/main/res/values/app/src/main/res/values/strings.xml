@@ -1,0 +1,13 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">JARVIS AI</string>
+    <string name="assistant_name">JARVIS</string>
+    <string name="welcome_message">Welcome to JARVIS AI</string>
+    <string name="listening">Listening...</string>
+    <string name="executing">Executing...</string>
+    <string name="speaking">Speaking...</string>
+    <string name="ready">Ready</string>
+
+</resources>
