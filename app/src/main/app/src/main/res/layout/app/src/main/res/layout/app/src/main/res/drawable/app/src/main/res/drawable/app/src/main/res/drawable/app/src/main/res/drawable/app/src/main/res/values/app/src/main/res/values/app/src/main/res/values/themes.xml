@@ -1,0 +1,20 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Jarvis"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#087EAA</item>
+        <item name="colorPrimaryVariant">#075985</item>
+        <item name="colorSecondary">#55D6FF</item>
+
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#071321</item>
+        <item name="android:navigationBarColor">#050B14</item>
+        <item name="android:windowBackground">#071321</item>
+
+    </style>
+
+</resources>
