@@ -1,0 +1,203 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_jarvis"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="45dp"
+            android:text="← BACK"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#193A55"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="JARVIS SETTINGS"
+            android:textColor="#55D6FF"
+            android:textSize="25sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="Configure your personal AI assistant"
+            android:textColor="#91AFC5"
+            android:textSize="13sp"/>
+
+        <!-- GEMINI SECTION -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="01  GEMINI AI BRAIN"
+            android:textColor="#55D6FF"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/geminiKey"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_input"
+            android:hint="Enter Gemini API Key"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8098AA"
+            android:inputType="textPassword"
+            android:singleLine="true"/>
+
+        <TextView
+            android:id="@+id/geminiStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="API key not configured"
+            android:textColor="#FFCB72"
+            android:textSize="12sp"/>
+
+        <!-- ELEVENLABS SECTION -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="02  ELEVENLABS VOICE"
+            android:textColor="#55D6FF"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/elevenLabsKey"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_input"
+            android:hint="ElevenLabs API Key"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8098AA"
+            android:inputType="textPassword"
+            android:singleLine="true"/>
+
+        <EditText
+            android:id="@+id/voiceId"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:hint="ElevenLabs Voice ID"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8098AA"
+            android:inputType="text"
+            android:singleLine="true"/>
+
+        <TextView
+            android:id="@+id/elevenLabsStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Optional voice not configured"
+            android:textColor="#FFCB72"
+            android:textSize="12sp"/>
+
+        <!-- ASSISTANT IDENTITY -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="03  ASSISTANT PERSONALITY"
+            android:textColor="#55D6FF"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/assistantName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_input"
+            android:hint="Assistant Name"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8098AA"
+            android:singleLine="true"
+            android:inputType="textCapSentences"/>
+
+        <EditText
+            android:id="@+id/personaPrompt"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input"
+            android:gravity="top|start"
+            android:hint="Describe your assistant personality..."
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8098AA"
+            android:inputType="textMultiLine|textCapSentences"
+            android:scrollbars="vertical"/>
+
+        <!-- ACCESSIBILITY -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="04  DEVICE AUTOMATION"
+            android:textColor="#55D6FF"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:text="Accessibility Service will be configured in the automation module. Enable it only after that module is installed."
+            android:textColor="#C1D4E4"
+            android:textSize="13sp"/>
+
+        <Button
+            android:id="@+id/accessibilityButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="OPEN ACCESSIBILITY SETTINGS"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#245778"/>
+
+        <!-- SAVE -->
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="30dp"
+            android:text="SAVE ALL SETTINGS"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#087EAA"/>
+
+    </LinearLayout>
+
+</ScrollView>
