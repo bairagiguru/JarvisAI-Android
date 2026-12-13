@@ -1,0 +1,151 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_jarvis"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp"
+        android:gravity="center_horizontal">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="J.A.R.V.I.S"
+                android:textColor="#55D6FF"
+                android:textSize="27sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12"/>
+
+            <Button
+                android:id="@+id/settingsButton"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="⚙"
+                android:textSize="19sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#193A55"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="PERSONAL AI ASSISTANT"
+            android:textColor="#8BAFC8"
+            android:textSize="11sp"
+            android:letterSpacing="0.2"/>
+
+        <View
+            android:layout_width="180dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="25dp"
+            android:background="#31516B"/>
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Ready"
+            android:textColor="#55D6FF"
+            android:textSize="19sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="I AM READY TO ASSIST YOU"
+            android:textColor="#829BB0"
+            android:textSize="10sp"/>
+
+        <FrameLayout
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/bg_card"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/micButton"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/mic_button"
+                android:text="🎙"
+                android:textColor="#FFFFFF"
+                android:textSize="42sp"
+                android:contentDescription="Start listening"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="TAP TO START"
+            android:textColor="#55D6FF"
+            android:textSize="12sp"
+            android:letterSpacing="0.15"/>
+
+        <Button
+            android:id="@+id/stopButton"
+            android:layout_width="160dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="15dp"
+            android:text="STOP"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#263B50"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="30dp"
+            android:background="#29435B"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="CONVERSATION HISTORY"
+            android:textColor="#55D6FF"
+            android:textSize="13sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/chatHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:padding="18dp"
+            android:background="@drawable/bg_card"
+            android:text="JARVIS:\nWelcome!"
+            android:textColor="#D6E8F5"
+            android:textSize="14sp"
+            android:lineSpacingExtra="6dp"
+            android:minHeight="110dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="12dp"
+            android:text="POWERED BY JARVIS AI"
+            android:textColor="#55758F"
+            android:textSize="10sp"/>
+
+    </LinearLayout>
+
+</ScrollView>
